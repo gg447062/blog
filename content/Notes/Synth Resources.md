@@ -20,6 +20,7 @@
 - https://github.com/elkayem/midi2cv
 - https://modularsynthesis.com/
 - http://www.sdiy.org/rfeng/lunetta.html
+- https://elucidatedvoyyd.neocities.org/
 
 
 #synth 
